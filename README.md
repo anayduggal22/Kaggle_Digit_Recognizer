@@ -6,7 +6,6 @@
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
 > Classifying handwritten digits (0–9) from the MNIST dataset using Random Forest.  
-> Part of my Phase 6 Data Science Roadmap.
 
 ---
 
@@ -45,13 +44,13 @@ kaggle-digit-recognizer/
 
 ## 📊 Sample Digits
 
-![Sample Digits](sample_digits.png)
+![Sample Digits](Sample_Digits.png)
 
 ---
 
 ## 📉 Confusion Matrix
 
-![Confusion Matrix](confusion_matrix.png)
+![Confusion Matrix](confused_matrix.png)
 
 ---
 
@@ -99,4 +98,10 @@ jupyter
 
 ---
 
-*Part of my self-taught Data Science roadmap — Phase 6: Kaggle EDA + Portfolio*
+## 👨‍💻 Author
+
+**Anay Duggal**
+
+---
+
+⭐ If you found this project helpful, consider giving it a star!
