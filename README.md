@@ -68,7 +68,7 @@ kaggle-digit-recognizer/
 - **CV Accuracy (3-fold):** ~0.9650
 - **Kaggle Score:** 0.96460
 
-> **Note:** Random Forest on raw pixels is a strong baseline. CNNs (Phase 7) will push this above 0.99 by learning spatial patterns in the image — something RF can't do.
+> **Note:** Random Forest on raw pixels is a strong baseline. CNNs will push this above 0.99 by learning spatial patterns in the image — something RF can't do.
 
 ---
 
